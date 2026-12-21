@@ -1,0 +1,36 @@
+# Main comparison: full fine-tuning vs. LoRA at ranks 4/8/16/32 (5 seeds each).
+model_name: bert-base-uncased
+seeds: [13, 14, 15, 16, 17]
+output_dir: outputs
+
+data:
+  val_size: 5000
+  max_length: 128
+  split_seed: 0
+
+train:
+  epochs: 3
+  batch_size: 32
+  eval_batch_size: 128
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  mixed_precision: "no"      # "bf16" on Ampere+ GPUs speeds things up; keep identical for all runs
+
+full:
+  enabled: true
+  learning_rate: 2.0e-5
+
+lora:
+  ranks: [4, 8, 16, 32]
+  alpha_ratio: 2.0           # lora_alpha = 2 * rank
+  dropout: 0.1
+  target_preset: qv          # query + value projections
+  learning_rate: 3.0e-4
+
+ablation:                    # used by `--suite ablation`
+  base_rank: 8
+  target_presets: [qv, qkv, attention, all_linear]
+  alpha_ratios: [0.5, 1.0, 2.0, 4.0]
+  learning_rates: [1.0e-4, 3.0e-4, 1.0e-3]
+  dropouts: [0.0, 0.1, 0.2]
+  full_learning_rates: [1.0e-5, 2.0e-5, 5.0e-5]

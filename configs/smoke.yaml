@@ -1,0 +1,30 @@
+# Tiny end-to-end check (minutes, CPU-friendly). Numbers from this config are meaningless.
+# The toy BERT below has the same module names as bert-base, so the LoRA targets still apply.
+model_name: google/bert_uncased_L-2_H-128_A-2
+seeds: [1, 2]
+output_dir: outputs/smoke
+
+data:
+  val_size: 200
+  train_size: 2000
+  test_size: 500
+  max_length: 64
+
+train:
+  epochs: 1
+  batch_size: 32
+
+full:
+  learning_rate: 1.0e-4
+
+lora:
+  ranks: [4, 8]
+  learning_rate: 1.0e-3
+
+ablation:
+  base_rank: 4
+  target_presets: [qv, qkv]
+  alpha_ratios: [1.0, 2.0]
+  learning_rates: [1.0e-3]
+  dropouts: [0.0]
+  full_learning_rates: [1.0e-4]

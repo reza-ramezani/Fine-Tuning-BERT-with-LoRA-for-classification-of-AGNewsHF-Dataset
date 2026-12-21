@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "lora-study: full fine-tuning vs. LoRA on AG News"
+authors:
+  - family-names: "Ramezani"
+    given-names: "Mohammadreza"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/OWNER/lora-vs-full-finetuning"
