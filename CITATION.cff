@@ -6,4 +6,4 @@ authors:
     given-names: "Mohammadreza"
 version: 0.1.0
 license: MIT
-repository-code: "https://github.com/OWNER/lora-vs-full-finetuning"
+repository-code: "https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset/"

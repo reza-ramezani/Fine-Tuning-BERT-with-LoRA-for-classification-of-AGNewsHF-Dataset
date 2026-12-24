@@ -1,6 +1,6 @@
 # lora-study: full fine-tuning vs. LoRA on AG News
 
-[![CI](https://github.com/OWNER/lora-vs-full-finetuning/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/lora-vs-full-finetuning/actions)
+[![CI](https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset/actions/workflows/ci.yml/badge.svg)](https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset/actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -38,7 +38,7 @@ adapters and the (trainable) classification head.
 ## Installation
 
 ```bash
-git clone https://github.com/OWNER/lora-vs-full-finetuning && cd lora-vs-full-finetuning
+git clone https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset && cd lora-vs-full-finetuning
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[train,report,dev]"       # reporting/tests only: pip install -e ".[report,dev]"
 ```
