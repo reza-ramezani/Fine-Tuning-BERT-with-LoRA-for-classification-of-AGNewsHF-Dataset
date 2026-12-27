@@ -2,6 +2,7 @@
 model_name: bert-base-uncased
 seeds: [13, 14, 15, 16, 17]
 output_dir: outputs
+gpu_price_per_hour: 0.35   # USD; placeholder, edit to your provider’s price
 
 data:
   val_size: 5000

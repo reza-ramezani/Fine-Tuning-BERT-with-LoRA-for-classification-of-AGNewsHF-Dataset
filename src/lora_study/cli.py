@@ -6,6 +6,7 @@ select     pick the ablation levels to confirm, from the screening runs
 aggregate  mean ± 95% CI tables across seeds, paired differences, CSV/JSON
 plot       parameter-efficiency and reliability figures
 analyze    error analysis and head-to-head comparison of two experiments
+diagnose   latency, cost, robustness, stability and representation analyses
 """
 
 from __future__ import annotations
@@ -15,6 +16,7 @@ import json
 import math
 import sys
 from dataclasses import asdict
+from pathlib import Path
 
 from . import __version__
 from .config import ConfigError, StudyConfig, load_config
@@ -85,7 +87,12 @@ def _cmd_run(args: argparse.Namespace) -> int:
     suite_dir = cfg.suite_dir(args.suite)
     for exp in exps:
         for seed in seeds:
-            result = run_experiment(cfg, exp, seed, suite_dir, data, force=args.force)
+            model_dir = None
+            if args.models_dir:
+                model_dir = Path(args.models_dir) / args.suite / exp.name / f"seed_{seed}"
+            result = run_experiment(
+                cfg, exp, seed, suite_dir, data, force=args.force, model_dir=model_dir
+            )
             log.info(
                 "%s seed %d: acc %.4f macro-F1 %.4f ECE %.4f (%.0fs)",
                 exp.name,
@@ -221,6 +228,22 @@ def _cmd_analyze(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_diagnose(args: argparse.Namespace) -> int:
+    from .evaluate import model_diagnostics
+
+    cfg = load_config(args.config)
+    out = model_diagnostics(
+        cfg,
+        args.suite,
+        Path(args.models_dir),
+        n_docs=args.docs,
+        backtranslation=args.back_translation,
+        paraphrases=Path(args.paraphrases) if args.paraphrases else None,
+    )
+    print(f"wrote {out}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="lora-study", description=__doc__.split("\n")[0])
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -240,6 +263,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--only", nargs="*", default=None, help="restrict to these experiment names")
     p.add_argument("--force", action="store_true", help="retrain even if a result exists")
     p.add_argument("--stage", choices=("screen", "confirm"), help="two-stage ablation")
+    p.add_argument("--models-dir", default=None, help="save each trained model here")
     p.set_defaults(func=_cmd_run)
 
     p = sub.add_parser("select", help="choose ablation levels to confirm")
@@ -264,6 +288,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--seed", type=int, default=13)
     p.add_argument("--examples", type=int, default=8)
     p.set_defaults(func=_cmd_analyze)
+    p = sub.add_parser("diagnose", help="inference-only analyses of saved models")
+    common(p)
+    p.add_argument("--models-dir", required=True)
+    p.add_argument("--docs", type=int, default=1000, help="test documents for robustness")
+    p.add_argument("--back-translation", action="store_true")
+    p.add_argument("--paraphrases", default=None, help="CSV with columns index,text")
+    p.set_defaults(func=_cmd_diagnose)
     return parser
 
 

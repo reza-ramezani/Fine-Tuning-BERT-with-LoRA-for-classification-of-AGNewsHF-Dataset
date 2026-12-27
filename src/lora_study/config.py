@@ -85,6 +85,7 @@ class StudyConfig:
     model_name: str = "bert-base-uncased"
     seeds: list[int] = field(default_factory=lambda: [13, 14, 15, 16, 17])
     output_dir: str = "outputs"
+    gpu_price_per_hour: float = 0.35  # USD, placeholder for cost estimates; edit it
     data: DataConfig = field(default_factory=DataConfig)
     train: TrainConfig = field(default_factory=TrainConfig)
     full: FullConfig = field(default_factory=FullConfig)
