@@ -11,9 +11,10 @@ from __future__ import annotations
 
 import json
 import math
+import shutil
 from collections import defaultdict
 from collections.abc import Sequence
-from dataclasses import asdict, dataclass, field, fields
+from dataclasses import asdict, dataclass, field, fields, replace
 from pathlib import Path
 
 import numpy as np
@@ -64,7 +65,10 @@ def run_dir(suite_dir: Path, experiment: str, seed: int) -> Path:
 
 def save_result(directory: Path, result: RunResult) -> None:
     directory.mkdir(parents=True, exist_ok=True)
-    (directory / "result.json").write_text(json.dumps(asdict(result), indent=2), encoding="utf-8")
+    # Written through a temporary file so an interrupted session cannot leave half a record.
+    tmp = directory / "result.json.tmp"
+    tmp.write_text(json.dumps(asdict(result), indent=2), encoding="utf-8")
+    tmp.replace(directory / "result.json")
 
 
 def load_result(path: Path) -> RunResult:
@@ -78,6 +82,26 @@ def load_result(path: Path) -> RunResult:
 
 def load_suite_results(suite_dir: Path) -> list[RunResult]:
     return [load_result(p) for p in sorted(suite_dir.glob("*/seed_*/result.json"))]
+
+
+def find_reusable(output_dir: Path, fingerprint: str, seed: int) -> Path | None:
+    """Directory of a finished run, in any suite, with the same training fingerprint."""
+    for path in sorted(output_dir.glob(f"*/*/seed_{seed}/result.json")):
+        if load_result(path).extra.get("fingerprint") == fingerprint:
+            if (path.parent / "predictions.npz").exists():
+                return path.parent
+    return None
+
+
+def reuse_run(source: Path, target: Path, exp: Experiment) -> RunResult:
+    """Copy a finished identical run under the name and role of ``exp``."""
+    old = load_result(source / "result.json")
+    extra = {**old.extra, "reused_from": f"{source.parent.parent.name}/{source.parent.name}"}
+    result = replace(old, experiment=exp.name, factor=exp.factor, level=exp.level, extra=extra)
+    target.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(source / "predictions.npz", target / "predictions.npz")
+    save_result(target, result)
+    return result
 
 
 def result_from(exp: Experiment, seed: int, **kwargs) -> RunResult:

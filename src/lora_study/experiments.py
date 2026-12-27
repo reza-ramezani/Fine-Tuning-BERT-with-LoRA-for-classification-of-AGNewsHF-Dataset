@@ -5,7 +5,9 @@ Pure Python (no ML imports), so grids can be inspected and unit-tested anywhere.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+import hashlib
+import json
+from dataclasses import asdict, dataclass
 
 from .config import TARGET_PRESETS, StudyConfig
 
@@ -128,3 +130,19 @@ def experiments_for(cfg: StudyConfig, suite: str) -> list[Experiment]:
     if suite == "ablation":
         return ablation_experiments(cfg)
     raise ValueError(f"unknown suite {suite!r}; choose from {SUITES}")
+
+
+def fingerprint(cfg: StudyConfig, exp: Experiment, seed: int) -> str:
+    """Hash of everything that affects a trained run.
+
+    Two runs with the same fingerprint are the same training job, even if they belong to
+    different suites; a changed setting gives a new fingerprint.
+    """
+    payload = {
+        "model": cfg.model_name,
+        "data": asdict(cfg.data),
+        "train": asdict(cfg.train),
+        "experiment": exp.signature(),
+        "seed": seed,
+    }
+    return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:16]
