@@ -46,7 +46,7 @@ class TrainConfig:
     weight_decay: float = 0.01
     warmup_ratio: float = 0.06
     max_grad_norm: float = 1.0
-    mixed_precision: str = "no"  # "no" or "bf16"
+    mixed_precision: str = "no"  # "no", "bf16" or "fp16"
 
 
 @dataclass
@@ -112,8 +112,8 @@ class StudyConfig:
             raise ConfigError("seeds must be a non-empty list of distinct integers")
         if any(r <= 0 for r in self.lora.ranks) or self.ablation.base_rank <= 0:
             raise ConfigError("LoRA ranks must be positive")
-        if self.train.mixed_precision not in ("no", "bf16"):
-            raise ConfigError("train.mixed_precision must be 'no' or 'bf16'")
+        if self.train.mixed_precision not in ("no", "bf16", "fp16"):
+            raise ConfigError("train.mixed_precision must be 'no', 'bf16' or 'fp16'")
         for preset in [self.lora.target_preset, *self.ablation.target_presets]:
             if preset not in TARGET_PRESETS:
                 raise ConfigError(

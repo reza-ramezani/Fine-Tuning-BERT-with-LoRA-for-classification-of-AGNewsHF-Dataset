@@ -48,7 +48,7 @@ def test_config_validation():
     with pytest.raises(ConfigError):
         StudyConfig.from_dict({"lora": {"rnaks": [4]}})
     with pytest.raises(ConfigError):
-        StudyConfig.from_dict({"train": {"mixed_precision": "fp16"}})
+        StudyConfig.from_dict({"train": {"mixed_precision": "fp8"}})
 
 
 def test_shipped_configs_load():

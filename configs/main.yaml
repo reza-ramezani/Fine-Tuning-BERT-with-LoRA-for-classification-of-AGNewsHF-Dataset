@@ -14,7 +14,7 @@ train:
   eval_batch_size: 128
   weight_decay: 0.01
   warmup_ratio: 0.06
-  mixed_precision: "no"      # "bf16" on Ampere+ GPUs speeds things up; keep identical for all runs
+  mixed_precision: "fp16"    # for T4-class GPUs; keep identical for all runs
 
 full:
   enabled: true
