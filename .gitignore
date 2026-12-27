@@ -11,8 +11,9 @@ checkpoints/
 wandb/
 .env
 .DS_Store
-# real annotation data is not committed; see docs/dataset_card.md
 data/raw/
 data/processed/
 logs/
 *.npz
+!results/**/*.npz
+models/

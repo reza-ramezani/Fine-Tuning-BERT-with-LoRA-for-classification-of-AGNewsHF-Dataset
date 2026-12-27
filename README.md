@@ -19,6 +19,9 @@ is reported as mean ± 95% confidence interval over seeds.
    scaling close any gap?
 4. Do the two methods make different mistakes (head-to-head disagreement, confident errors)?
 5. Which LoRA design choices matter: target modules, `alpha/r` scaling, learning rate, dropout?
+6. What do the two methods cost at inference and in training (latency, throughput, size, money)?
+7. How robust and stable are they (perturbed inputs, selective prediction, seed-to-seed
+   disagreement), and how far does each move the encoder's representations (linear CKA)?
 
 ## Experimental protocol
 
@@ -28,9 +31,12 @@ is reported as mean ± 95% confidence interval over seeds.
 | Model | `bert-base-uncased` + linear classification head (configurable). |
 | Seeds | Seeds control head/adapter initialisation, dropout and data order. Equal seeds share data order and head initialisation across methods, enabling **paired** comparisons. |
 | Selection | The checkpoint with the best **validation** accuracy is restored; the test set is scored once. Temperature is fitted on validation logits only. |
-| Fairness | Each method has its own learning rate (LoRA typically needs a larger one). The ablation sweeps learning rate for both methods on the same validation split so neither is under-tuned by default. |
+| Fairness | Each method has its own learning rate (LoRA typically needs a larger one). The ablation sweeps learning rate for both methods on the same validation split. The main suite keeps its pre-set learning rates. |
 | Statistics | 95% Student-t intervals over seeds; paired differences by seed; exact McNemar test for two models on the same test documents. |
 | Cost | Training time is measured around optimisation steps only (CUDA-synchronised); peak memory is `torch.cuda.max_memory_allocated` over the whole run. Both are only comparable within one machine and one precision setting. |
+
+LoRA also leaves BERT's pooler frozen while full fine-tuning updates it, so the comparison is
+between the two methods as commonly used, not between encoder updates alone.
 
 Trainable-parameter percentages are `trainable / total`, where PEFT's total includes the
 adapters and the (trainable) classification head.
@@ -38,7 +44,7 @@ adapters and the (trainable) classification head.
 ## Installation
 
 ```bash
-git clone https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset && cd lora-vs-full-finetuning
+git clone https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset && cd Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[train,report,dev]"       # reporting/tests only: pip install -e ".[report,dev]"
 ```
@@ -52,8 +58,14 @@ lora-study aggregate --config configs/main.yaml --suite main       # tables, CSV
 lora-study plot      --config configs/main.yaml --suite main --reliability full_ft lora_r8
 lora-study analyze   --config configs/main.yaml --suite main --a full_ft --b lora_r8 --seed 13
 
-lora-study run       --config configs/ablation.yaml --suite ablation
+# two-stage ablation (run the main suite first: two ablation points reuse its runs)
+lora-study run       --config configs/ablation.yaml --suite ablation --stage screen
+lora-study select    --config configs/ablation.yaml
+lora-study run       --config configs/ablation.yaml --suite ablation --stage confirm
 lora-study aggregate --config configs/ablation.yaml --suite ablation
+
+# inference-only analyses; needs `--models-dir models` on the `run` commands
+lora-study diagnose  --config configs/main.yaml --suite main --models-dir models --back-translation
 ```
 
 `configs/smoke.yaml` is a minutes-long end-to-end check with a toy BERT; its numbers are
@@ -76,6 +88,14 @@ dropout 0.1, lr 3e-4); the base point is trained once and re-attached to every f
 | Dropout | 0.0, 0.1, 0.2 |
 | Learning rate (full FT) | 1e-5, 2e-5, 5e-5 |
 
+**Two-stage protocol, fixed before any results.** Every level is first trained with one seed
+(13). The three levels with the highest **validation** accuracy (ties broken by name) are then
+trained with seeds 14 and 15. The other levels are reported as single-seed screening results,
+without intervals. The base and full-FT 2e-5 points are identical to main-suite runs and are
+reused, so they are not part of the ranking. Test scores play no role in the selection.
+
+The default settings give 43 training runs: 25 main, 12 screening and 6 confirmation.
+
 One-factor-at-a-time sweeps are cheap and interpretable but cannot reveal interactions
 (e.g. the best learning rate may depend on the target modules).
 
@@ -95,6 +115,14 @@ One-factor-at-a-time sweeps are cheap and interpretable but cannot reveal intera
 Record the GPU model, precision (`mixed_precision`), library versions
 (`pip freeze > outputs/requirements.lock`) and the seeds beside the table.
 
+## Findings
+
+> To be written from the results, one short paragraph per question above.
+
+Efficiency, robustness, stability and representation tables are written to
+`outputs/main/diagnostics/`. Latency depends on the GPU, and cost uses the editable
+`gpu_price_per_hour` in the config.
+
 ## Repository layout
 
 ```
@@ -108,7 +136,11 @@ src/lora_study/
   stats.py        t-intervals, paired differences, exact McNemar test
   results.py      run records, aggregation across seeds, paired comparisons
   analysis.py     confusions, confident errors, head-to-head disagreement
+  selection.py    two-stage ablation: validation-based choice of levels
+  diagnostics.py  risk-coverage, seed churn, linear CKA, text perturbations
+  evaluate.py     latency, size, cost, robustness and representations of saved models
   reporting.py / plots.py / cli.py
+notebooks/        resumable Colab runners (parts A and B) and the analysis notebook
 configs/          main, ablation, smoke
 tests/            unit tests for everything except the GPU training loop
 ```
