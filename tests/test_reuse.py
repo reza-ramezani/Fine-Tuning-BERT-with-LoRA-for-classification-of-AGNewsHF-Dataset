@@ -37,10 +37,26 @@ def test_reuse_copies_run_under_new_name(tmp_path):
     fp = fingerprint(cfg, full, 13)
     source = run_dir(tmp_path / "main", full.name, 13)
     result = result_from(
-        full, 13, class_names=["a", "b"], accuracy=0.9, macro_f1=0.9, per_class_f1=[0.9, 0.9],
-        ece=0.1, mce=0.2, nll=0.3, brier=0.1, temperature=1.0, ece_temp_scaled=0.1,
-        nll_temp_scaled=0.3, trainable_params=1, total_params=2, train_seconds=1.0,
-        peak_memory_mb=None, best_epoch=1, best_val_accuracy=0.9, extra={"fingerprint": fp},
+        full,
+        13,
+        class_names=["a", "b"],
+        accuracy=0.9,
+        macro_f1=0.9,
+        per_class_f1=[0.9, 0.9],
+        ece=0.1,
+        mce=0.2,
+        nll=0.3,
+        brier=0.1,
+        temperature=1.0,
+        ece_temp_scaled=0.1,
+        nll_temp_scaled=0.3,
+        trainable_params=1,
+        total_params=2,
+        train_seconds=1.0,
+        peak_memory_mb=None,
+        best_epoch=1,
+        best_val_accuracy=0.9,
+        extra={"fingerprint": fp},
     )
     save_result(source, result)
     z = np.zeros((2, 2))

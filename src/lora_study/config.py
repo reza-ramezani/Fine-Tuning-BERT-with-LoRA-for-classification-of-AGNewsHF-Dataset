@@ -69,6 +69,8 @@ class AblationSettings:
     """One-factor-at-a-time sweeps around a single base LoRA configuration."""
 
     base_rank: int = 8
+    screen_seed: int | None = None  # seed of the screening stage; default: the first seed
+    confirm_top_k: int = 3  # best levels by validation accuracy get the remaining seeds
     target_presets: list[str] = field(
         default_factory=lambda: ["qv", "qkv", "attention", "all_linear"]
     )
@@ -119,8 +121,15 @@ class StudyConfig:
                 raise ConfigError(
                     f"unknown target preset {preset!r}; choose from {sorted(TARGET_PRESETS)}"
                 )
+        if self.screen_seed not in self.seeds or self.ablation.confirm_top_k < 1:
+            raise ConfigError("ablation needs screen_seed in seeds and confirm_top_k >= 1")
         if self.data.val_size <= 0:
             raise ConfigError("data.val_size must be positive")
+
+    @property
+    def screen_seed(self) -> int:
+        seed = self.ablation.screen_seed
+        return self.seeds[0] if seed is None else seed
 
     def suite_dir(self, suite: str) -> Path:
         return Path(self.output_dir) / suite

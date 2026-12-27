@@ -2,6 +2,7 @@
 
 plan       list the experiments of a suite and the number of training runs
 run        train every (experiment, seed) pair that has no result yet
+select     pick the ablation levels to confirm, from the screening runs
 aggregate  mean ± 95% CI tables across seeds, paired differences, CSV/JSON
 plot       parameter-efficiency and reliability figures
 analyze    error analysis and head-to-head comparison of two experiments
@@ -11,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 from dataclasses import asdict
 
@@ -25,6 +27,7 @@ from .results import (
     run_dir,
     summarize,
 )
+from .selection import confirm_names, save_selection, select_top
 from .utils import get_logger
 
 log = get_logger("lora_study.cli")
@@ -63,6 +66,14 @@ def _cmd_run(args: argparse.Namespace) -> int:
     cfg = load_config(args.config)
     seeds = args.seeds or cfg.seeds
     exps = _select(cfg, args.suite, args.only)
+    if args.stage:
+        if args.suite != "ablation" or args.only or args.seeds:
+            raise ConfigError("--stage works with --suite ablation and without --only/--seeds")
+        if args.stage == "screen":
+            seeds = [cfg.screen_seed]
+        else:
+            path = cfg.suite_dir(args.suite) / "selection.json"
+            exps = _select(cfg, args.suite, confirm_names(cfg, path))
     try:
         from .data import prepare_data
         from .training import run_experiment
@@ -87,8 +98,26 @@ def _cmd_run(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_select(args: argparse.Namespace) -> int:
+    cfg = load_config(args.config)
+    suite_dir = cfg.suite_dir("ablation")
+    selection = select_top(cfg, load_suite_results(suite_dir))
+    save_selection(suite_dir / "selection.json", selection)
+    print("\n".join(selection["selected"]))
+    return 0
+
+
 def _ordered_names(cfg: StudyConfig, suite: str) -> list[str]:
     return [e.name for e in experiments_for(cfg, suite)]
+
+
+def _nan_to_none(value):
+    """NaN is not valid JSON (single-seed intervals, memory on CPU)."""
+    if isinstance(value, dict):
+        return {k: _nan_to_none(v) for k, v in value.items()}
+    if isinstance(value, list | tuple):
+        return [_nan_to_none(v) for v in value]
+    return None if isinstance(value, float) and math.isnan(value) else value
 
 
 def _cmd_aggregate(args: argparse.Namespace) -> int:
@@ -129,7 +158,7 @@ def _cmd_aggregate(args: argparse.Namespace) -> int:
     out.write_text("\n".join(sections), encoding="utf-8")
     (suite_dir / "summary.csv").write_text(summaries_csv(summaries), encoding="utf-8")
     (suite_dir / "summary.json").write_text(
-        json.dumps([asdict(s) for s in summaries], indent=2), encoding="utf-8"
+        json.dumps(_nan_to_none([asdict(s) for s in summaries]), indent=2), encoding="utf-8"
     )
     print("\n".join(sections))
     print(f"written: {out}, summary.csv, summary.json")
@@ -210,7 +239,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--seeds", type=int, nargs="*", default=None, help="override config seeds")
     p.add_argument("--only", nargs="*", default=None, help="restrict to these experiment names")
     p.add_argument("--force", action="store_true", help="retrain even if a result exists")
+    p.add_argument("--stage", choices=("screen", "confirm"), help="two-stage ablation")
     p.set_defaults(func=_cmd_run)
+
+    p = sub.add_parser("select", help="choose ablation levels to confirm")
+    p.add_argument("--config", required=True)
+    p.set_defaults(func=_cmd_select)
 
     p = sub.add_parser("aggregate", help="tables across seeds")
     common(p)
