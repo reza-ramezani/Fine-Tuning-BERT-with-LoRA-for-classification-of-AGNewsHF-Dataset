@@ -4,6 +4,8 @@ title: "lora-study: full fine-tuning vs. LoRA on AG News"
 authors:
   - family-names: "Ramezani"
     given-names: "Mohammadreza"
-version: 0.1.0
+version: 1.0.0
+date-released: "2026-12-29"
 license: MIT
 repository-code: "https://github.com/reza-ramezani/Fine-Tuning-BERT-with-LoRA-for-classification-of-AGNewsHF-Dataset/"
+url: "https://huggingface.co/reza-ramezani/bert-agnews-full-vs-lora"
