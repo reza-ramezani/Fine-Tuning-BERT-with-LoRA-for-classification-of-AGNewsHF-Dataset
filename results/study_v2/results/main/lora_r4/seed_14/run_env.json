@@ -1,0 +1,11 @@
+{
+  "git_commit": "ab1537bd9f51dc7df81a0090e015842e97db7125",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "transformers": "5.27.1",
+  "peft": "0.22.0",
+  "datasets": "5.2.0",
+  "mixed_precision": "fp16"
+}

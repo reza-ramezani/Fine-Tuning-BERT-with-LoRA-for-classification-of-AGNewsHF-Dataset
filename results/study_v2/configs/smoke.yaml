@@ -1,0 +1,36 @@
+model_name: google/bert_uncased_L-2_H-128_A-2
+seeds:
+- 1
+- 2
+output_dir: /content/lora_study/study_v2/smoke
+data:
+  val_size: 200
+  train_size: 2000
+  test_size: 500
+  max_length: 64
+  dataset_name: fancyzhx/ag_news
+train:
+  epochs: 1
+  batch_size: 32
+  mixed_precision: fp16
+full:
+  learning_rate: 0.0001
+lora:
+  ranks:
+  - 4
+  - 8
+  learning_rate: 0.001
+ablation:
+  base_rank: 4
+  target_presets:
+  - qv
+  - qkv
+  alpha_ratios:
+  - 1.0
+  - 2.0
+  learning_rates:
+  - 0.001
+  dropouts:
+  - 0.0
+  full_learning_rates:
+  - 0.0001

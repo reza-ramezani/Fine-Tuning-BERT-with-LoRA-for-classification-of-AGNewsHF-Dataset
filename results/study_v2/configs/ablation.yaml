@@ -1,0 +1,55 @@
+model_name: bert-base-uncased
+seeds:
+- 13
+- 14
+- 15
+output_dir: /content/lora_study/study_v2/results
+data:
+  val_size: 5000
+  max_length: 128
+  split_seed: 0
+  dataset_name: fancyzhx/ag_news
+train:
+  epochs: 3
+  batch_size: 32
+  eval_batch_size: 128
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  mixed_precision: fp16
+full:
+  enabled: true
+  learning_rate: 2.0e-05
+lora:
+  ranks:
+  - 4
+  - 8
+  - 16
+  - 32
+  alpha_ratio: 2.0
+  dropout: 0.1
+  target_preset: qv
+  learning_rate: 0.0003
+ablation:
+  base_rank: 8
+  target_presets:
+  - qv
+  - qkv
+  - attention
+  - all_linear
+  alpha_ratios:
+  - 0.5
+  - 1.0
+  - 2.0
+  - 4.0
+  learning_rates:
+  - 0.0001
+  - 0.0003
+  - 0.001
+  dropouts:
+  - 0.0
+  - 0.1
+  - 0.2
+  full_learning_rates:
+  - 1.0e-05
+  - 2.0e-05
+  - 5.0e-05

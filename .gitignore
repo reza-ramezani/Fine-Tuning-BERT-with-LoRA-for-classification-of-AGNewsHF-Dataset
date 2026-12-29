@@ -17,3 +17,6 @@ logs/
 *.npz
 !results/**/*.npz
 models/
+
+# the published study, including its logs, is versioned
+!results/**

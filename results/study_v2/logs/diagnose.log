@@ -1,0 +1,646 @@
+2026-12-28 17:55:35,700 INFO numexpr.utils: NumExpr defaulting to 2 threads.
+2026-12-28 17:55:35,930 INFO datasets: TensorFlow version 2.22.0 available.
+2026-12-28 17:55:35,931 INFO datasets: JAX version 0.11.1 available.
+2026-12-28 17:55:36,197 INFO httpx2: HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:36,246 INFO httpx2: HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/eb185aade064a813bc0b7f42de02595523103ca4/ag_news.py "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:36,365 INFO httpx2: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/fancyzhx/ag_news/fancyzhx/ag_news.py "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:36,564 INFO httpx2: HTTP Request: GET https://huggingface.co/api/datasets/fancyzhx/ag_news/revision/eb185aade064a813bc0b7f42de02595523103ca4 "HTTP/1.1 200 OK"
+2026-12-28 17:55:36,610 INFO httpx2: HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/eb185aade064a813bc0b7f42de02595523103ca4/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:36,729 INFO httpx2: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=fancyzhx/ag_news "HTTP/1.1 200 OK"
+2026-12-28 17:55:36,783 INFO httpx2: HTTP Request: GET https://huggingface.co/api/datasets/fancyzhx/ag_news/tree/eb185aade064a813bc0b7f42de02595523103ca4/data?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-28 17:55:36,834 INFO httpx2: HTTP Request: GET https://huggingface.co/api/datasets/fancyzhx/ag_news/tree/eb185aade064a813bc0b7f42de02595523103ca4?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-28 17:55:36,885 INFO httpx2: HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/eb185aade064a813bc0b7f42de02595523103ca4/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:39,362 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/revision/main "HTTP/1.1 200 OK"
+2026-12-28 17:55:39,411 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:39,463 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-en-de/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/tokenizer_config.json?%2FHelsinki-NLP%2Fopus-mt-en-de%2Fresolve%2F4b4aed64a3dbdbc26d3af6618866a8068f0c346d%2Ftokenizer_config.json=&etag=%22c1fe32f77a961c887ae8266fbd92f4f583fe309a%22 "HTTP/1.1 200 OK"
+2026-12-28 17:55:39,521 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:39,577 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-28 17:55:39,623 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/source.spm "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:39,682 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-en-de/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/source.spm?%2FHelsinki-NLP%2Fopus-mt-en-de%2Fresolve%2F4b4aed64a3dbdbc26d3af6618866a8068f0c346d%2Fsource.spm=&etag=%22e73d58f99c702eb1746e3dc55bc76255d7aa4a94%22 "HTTP/1.1 200 OK"
+2026-12-28 17:55:39,775 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/target.spm "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:39,833 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-en-de/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/target.spm?%2FHelsinki-NLP%2Fopus-mt-en-de%2Fresolve%2F4b4aed64a3dbdbc26d3af6618866a8068f0c346d%2Ftarget.spm=&etag=%229dd0d88081be8d75fbc029762329cc11bfad07b9%22 "HTTP/1.1 200 OK"
+2026-12-28 17:55:39,895 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:39,954 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-en-de/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/vocab.json?%2FHelsinki-NLP%2Fopus-mt-en-de%2Fresolve%2F4b4aed64a3dbdbc26d3af6618866a8068f0c346d%2Fvocab.json=&etag=%220da41bcf74fa9a6af4855c7350e27819796d9ca9%22 "HTTP/1.1 200 OK"
+2026-12-28 17:55:40,070 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/target_vocab.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,121 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,167 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,213 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/tokenizer.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,262 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/chat_template.jinja "HTTP/1.1 404 Not Found"
+/usr/local/lib/python3.13/dist-packages/transformers/models/marian/tokenization_marian.py:176: UserWarning: Recommended: pip install sacremoses.
+  warnings.warn("Recommended: pip install sacremoses.")
+2026-12-28 17:55:40,451 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/revision/main "HTTP/1.1 200 OK"
+2026-12-28 17:55:40,501 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,551 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:40,611 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-en-de/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/config.json?%2FHelsinki-NLP%2Fopus-mt-en-de%2Fresolve%2F4b4aed64a3dbdbc26d3af6618866a8068f0c346d%2Fconfig.json=&etag=%220a49d3f4024d5ea51560d51f29d75722d794fb16%22 "HTTP/1.1 200 OK"
+2026-12-28 17:55:40,664 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,720 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:40,766 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/pytorch_model.bin "HTTP/1.1 200 OK"
+2026-12-28 17:55:40,826 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/xet-read-token/4b4aed64a3dbdbc26d3af6618866a8068f0c346d "HTTP/1.1 200 OK"
+2026-12-28 17:55:43,940 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-28 17:55:43,998 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de "HTTP/1.1 200 OK"
+2026-12-28 17:55:44,183 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/commits/main "HTTP/1.1 200 OK"
+2026-12-28 17:55:44,251 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-28 17:55:44,336 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/commits/refs%2Fpr%2F5 "HTTP/1.1 200 OK"
+2026-12-28 17:55:44,432 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/commits/refs%2Fpr%2F4 "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 258/258 [00:00<00:00, 24252.68it/s]
+2026-12-28 17:55:44,718 INFO httpx2: HTTP Request: POST https://safetensors-convert.hf.space/gradio_api/call/run "HTTP/1.1 200 OK"
+2026-12-28 17:55:45,792 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-en-de/resolve/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:55:45,847 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-en-de/4b4aed64a3dbdbc26d3af6618866a8068f0c346d/generation_config.json?%2FHelsinki-NLP%2Fopus-mt-en-de%2Fresolve%2F4b4aed64a3dbdbc26d3af6618866a8068f0c346d%2Fgeneration_config.json=&etag=%223d05a5bad924f2121cf5a006b36dfda02970289b%22 "HTTP/1.1 200 OK"
+2026-12-28 17:55:45,862 INFO httpx2: HTTP Request: GET https://safetensors-convert.hf.space/gradio_api/call/run/564c0cbccf104ad4ad5bf3141368bd46 "HTTP/1.1 200 OK"
+2026-12-28 17:55:45,949 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/commits/main "HTTP/1.1 200 OK"
+2026-12-28 17:55:46,013 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-28 17:55:46,088 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/commits/refs%2Fpr%2F5 "HTTP/1.1 200 OK"
+2026-12-28 17:55:46,181 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-de/commits/refs%2Fpr%2F4 "HTTP/1.1 200 OK"
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+2026-12-28 17:57:46,607 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/revision/main "HTTP/1.1 200 OK"
+2026-12-28 17:57:46,662 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:57:46,724 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-de-en/1a922f3b32a8e809e17a47d4b32142d8105924e5/tokenizer_config.json?%2FHelsinki-NLP%2Fopus-mt-de-en%2Fresolve%2F1a922f3b32a8e809e17a47d4b32142d8105924e5%2Ftokenizer_config.json=&etag=%226dafd08e4b7bed18a02878f5384793168a8d079c%22 "HTTP/1.1 200 OK"
+2026-12-28 17:57:46,778 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:46,840 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-28 17:57:46,887 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/source.spm "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:57:46,951 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-de-en/1a922f3b32a8e809e17a47d4b32142d8105924e5/source.spm?%2FHelsinki-NLP%2Fopus-mt-de-en%2Fresolve%2F1a922f3b32a8e809e17a47d4b32142d8105924e5%2Fsource.spm=&etag=%229dd0d88081be8d75fbc029762329cc11bfad07b9%22 "HTTP/1.1 200 OK"
+2026-12-28 17:57:47,049 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/target.spm "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:57:47,112 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-de-en/1a922f3b32a8e809e17a47d4b32142d8105924e5/target.spm?%2FHelsinki-NLP%2Fopus-mt-de-en%2Fresolve%2F1a922f3b32a8e809e17a47d4b32142d8105924e5%2Ftarget.spm=&etag=%22e73d58f99c702eb1746e3dc55bc76255d7aa4a94%22 "HTTP/1.1 200 OK"
+2026-12-28 17:57:47,186 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:57:47,371 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-de-en/1a922f3b32a8e809e17a47d4b32142d8105924e5/vocab.json?%2FHelsinki-NLP%2Fopus-mt-de-en%2Fresolve%2F1a922f3b32a8e809e17a47d4b32142d8105924e5%2Fvocab.json=&etag=%220da41bcf74fa9a6af4855c7350e27819796d9ca9%22 "HTTP/1.1 200 OK"
+2026-12-28 17:57:47,444 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/target_vocab.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:47,501 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:47,546 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:47,592 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/tokenizer.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:47,640 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:47,821 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/revision/main "HTTP/1.1 200 OK"
+2026-12-28 17:57:47,870 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:47,924 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:57:47,978 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-de-en/1a922f3b32a8e809e17a47d4b32142d8105924e5/config.json?%2FHelsinki-NLP%2Fopus-mt-de-en%2Fresolve%2F1a922f3b32a8e809e17a47d4b32142d8105924e5%2Fconfig.json=&etag=%227417e176589d903bb57420c5546287d810941afb%22 "HTTP/1.1 200 OK"
+2026-12-28 17:57:48,030 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:48,080 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:48,126 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/pytorch_model.bin "HTTP/1.1 200 OK"
+2026-12-28 17:57:48,175 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/xet-read-token/1a922f3b32a8e809e17a47d4b32142d8105924e5 "HTTP/1.1 200 OK"
+2026-12-28 17:57:51,773 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:51,955 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en "HTTP/1.1 200 OK"
+2026-12-28 17:57:52,040 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/commits/main "HTTP/1.1 200 OK"
+2026-12-28 17:57:52,149 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-28 17:57:52,253 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/commits/refs%2Fpr%2F6 "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 258/258 [00:00<00:00, 20510.04it/s]
+2026-12-28 17:57:52,315 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/refs%2Fpr%2F6/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:57:52,399 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/refs%2Fpr%2F6/model.safetensors "HTTP/1.1 200 OK"
+2026-12-28 17:57:52,576 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Helsinki-NLP/opus-mt-de-en/xet-read-token/6f6b23ef5ef8a586414ad9d2b7dda64ca5352935 "HTTP/1.1 200 OK"
+2026-12-28 17:57:54,771 INFO httpx2: HTTP Request: HEAD https://huggingface.co/Helsinki-NLP/opus-mt-de-en/resolve/1a922f3b32a8e809e17a47d4b32142d8105924e5/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:57:54,832 INFO httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Helsinki-NLP/opus-mt-de-en/1a922f3b32a8e809e17a47d4b32142d8105924e5/generation_config.json?%2FHelsinki-NLP%2Fopus-mt-de-en%2Fresolve%2F1a922f3b32a8e809e17a47d4b32142d8105924e5%2Fgeneration_config.json=&etag=%223d05a5bad924f2121cf5a006b36dfda02970289b%22 "HTTP/1.1 200 OK"
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+2026-12-28 17:59:50,947 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:59:50,996 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,046 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/config.json "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,099 INFO httpx2: HTTP Request: GET https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/config.json "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,151 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,199 INFO httpx2: HTTP Request: GET https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,267 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:59:51,319 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-28 17:59:51,371 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:59:51,421 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,470 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/vocab.txt "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,523 INFO httpx2: HTTP Request: GET https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/vocab.txt "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,602 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer.json "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,653 INFO httpx2: HTTP Request: GET https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer.json "HTTP/1.1 200 OK"
+2026-12-28 17:59:51,719 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:59:51,774 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:59:51,824 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-28 17:59:51,953 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 17:59:52,003 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-28 17:59:52,060 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-28 17:59:52,128 INFO httpx2: HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/model.safetensors "HTTP/1.1 200 OK"
+2026-12-28 17:59:52,176 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/xet-read-token/86b5e0934494bd15c9632b12f734a8a67f723594 "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5203.69it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  15%|█▌        | 31/201 [00:00<00:00, 281.95it/s]
+Loading weights:  30%|██▉       | 60/201 [00:00<00:00, 256.34it/s]
+Loading weights:  50%|████▉     | 100/201 [00:00<00:00, 316.41it/s]
+Loading weights:  69%|██████▊   | 138/201 [00:00<00:00, 340.17it/s]
+Loading weights:  90%|████████▉ | 180/201 [00:00<00:00, 367.18it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 356.23it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  32%|███▏      | 64/201 [00:00<00:00, 605.73it/s]
+Loading weights:  67%|██████▋   | 134/201 [00:00<00:00, 649.47it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 681.11it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  41%|████      | 82/201 [00:00<00:00, 788.42it/s]
+Loading weights:  80%|████████  | 161/201 [00:00<00:00, 759.81it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 779.48it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  39%|███▉      | 79/201 [00:00<00:00, 789.49it/s]
+Loading weights:  79%|███████▊  | 158/201 [00:00<00:00, 739.71it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 763.78it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  57%|█████▋    | 114/201 [00:00<00:00, 745.11it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 1228.49it/s]
+2026-12-28 18:04:18,694 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:04:18,749 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:  21%|██        | 42/199 [00:00<00:00, 303.96it/s]
+Loading weights:  63%|██████▎   | 125/199 [00:00<00:00, 536.94it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 567.86it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+2026-12-28 18:05:25,489 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:05:25,543 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4116.02it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:06:30,601 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:06:30,658 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4134.35it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:07:35,859 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:07:35,912 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4123.38it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:08:42,221 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:08:42,274 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4823.85it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:09:48,800 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:09:48,850 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4782.45it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:10:55,546 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:10:55,602 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4010.20it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:12:02,256 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:12:02,302 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7150.77it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:13:07,968 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:13:08,021 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13132.57it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:14:13,474 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:14:13,526 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9437.12it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:15:18,492 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:15:18,546 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11795.57it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:16:23,066 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:16:23,112 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14869.97it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:17:27,516 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:17:27,574 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 16320.57it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:18:32,443 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:18:32,492 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4068.73it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:19:37,328 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:19:37,378 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4166.46it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:20:43,760 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:20:43,814 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4059.68it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:21:50,184 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:21:50,230 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4156.31it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:22:55,992 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:22:56,045 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7871.02it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:24:01,273 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:24:01,325 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12408.26it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-28 18:25:05,964 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-28 18:25:06,013 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4217.34it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+wrote /content/lora_study/study_v2/results/main/diagnostics

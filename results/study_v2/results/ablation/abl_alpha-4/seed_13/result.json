@@ -1,0 +1,72 @@
+{
+  "experiment": "abl_alpha-4",
+  "seed": 13,
+  "method": "lora",
+  "factor": "alpha_ratio",
+  "level": "4",
+  "learning_rate": 0.0003,
+  "rank": 8,
+  "alpha": 32.0,
+  "dropout": 0.1,
+  "target_modules": [
+    "query",
+    "value"
+  ],
+  "class_names": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "accuracy": 0.9428947368421052,
+  "macro_f1": 0.9428771155081501,
+  "per_class_f1": [
+    0.9539594843462247,
+    0.9870950750592573,
+    0.9115209836941994,
+    0.918932918932919
+  ],
+  "ece": 0.015050619495709667,
+  "mce": 0.3536015198234809,
+  "nll": 0.17696800410445046,
+  "brier": 0.08860294989956903,
+  "temperature": 1.169287035148108,
+  "ece_temp_scaled": 0.006477070351055533,
+  "nll_temp_scaled": 0.1724154215885183,
+  "trainable_params": 297988,
+  "total_params": 109783304,
+  "train_seconds": 1336.3589088369997,
+  "peak_memory_mb": 1882.56201171875,
+  "best_epoch": 3,
+  "best_val_accuracy": 0.9418,
+  "extra": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "mixed_precision": "fp16",
+    "fingerprint": "eb146d59a1584b0b",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.3034017878104132,
+        "val_loss": 0.19261851711130204,
+        "val_accuracy": 0.9352,
+        "steps_per_second": 8.067414197948974
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.18108130589285093,
+        "val_loss": 0.17541192107863957,
+        "val_accuracy": 0.938,
+        "steps_per_second": 8.070569898815856
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.15397773959202837,
+        "val_loss": 0.17084490773874128,
+        "val_accuracy": 0.9418,
+        "steps_per_second": 8.066592418182255
+      }
+    ]
+  }
+}

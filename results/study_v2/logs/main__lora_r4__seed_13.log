@@ -1,0 +1,100 @@
+2026-12-27 20:15:39,655 HTTP Request: POST https://huggingface.co/api/models/reza-ramezani/bert-agnews-full-vs-lora/preupload/main "HTTP/1.1 200 OK"
+2026-12-27 20:15:39,986 HTTP Request: POST https://huggingface.co/api/models/reza-ramezani/bert-agnews-full-vs-lora/commit/main "HTTP/1.1 200 OK"
+2026-12-27 20:15:40,036 HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 20:15:40,091 HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/eb185aade064a813bc0b7f42de02595523103ca4/ag_news.py "HTTP/1.1 404 Not Found"
+2026-12-27 20:15:40,213 HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/fancyzhx/ag_news/fancyzhx/ag_news.py "HTTP/1.1 404 Not Found"
+2026-12-27 20:15:40,459 HTTP Request: GET https://huggingface.co/api/datasets/fancyzhx/ag_news/revision/eb185aade064a813bc0b7f42de02595523103ca4 "HTTP/1.1 200 OK"
+2026-12-27 20:15:40,502 HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/eb185aade064a813bc0b7f42de02595523103ca4/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-27 20:15:40,630 HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=fancyzhx/ag_news "HTTP/1.1 200 OK"
+2026-12-27 20:15:40,679 HTTP Request: GET https://huggingface.co/api/datasets/fancyzhx/ag_news/tree/eb185aade064a813bc0b7f42de02595523103ca4/data?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-27 20:15:40,736 HTTP Request: GET https://huggingface.co/api/datasets/fancyzhx/ag_news/tree/eb185aade064a813bc0b7f42de02595523103ca4?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-27 20:15:40,788 HTTP Request: HEAD https://huggingface.co/datasets/fancyzhx/ag_news/resolve/eb185aade064a813bc0b7f42de02595523103ca4/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-27 20:15:40,888 HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 20:15:40,933 HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-27 20:15:40,985 HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 20:15:41,030 HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-27 20:15:41,072 HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 20:15:41,120 HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-27 20:15:41,793 HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 20:15:41,845 HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-27 20:15:42,515 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,562 HTTP Request: GET https://huggingface.co/api/organizations/kernels-community/overview "HTTP/1.1 200 OK"
+2026-12-27 20:15:42,607 HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/activation/refs "HTTP/1.1 200 OK"
+2026-12-27 20:15:42,656 HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/activation/tree/ac1456bb9b6a4afaafda9e7813162f9a6b8fd762/build?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-27 20:15:42,797 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,798 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,800 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,802 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,803 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,804 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,805 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,806 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,808 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,809 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:15:42,810 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,170 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,171 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,174 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,176 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,177 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,179 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,180 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,182 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,183 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,185 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,186 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:42,188 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,399 lora_r4 seed 13 epoch 1: val acc 0.9292 (7.5 steps/s)
+2026-12-27 20:23:52,409 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,410 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,411 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,413 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,415 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,417 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,419 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,420 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,421 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,425 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,426 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:23:52,428 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,782 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,783 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,786 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,787 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,788 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,789 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,790 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,792 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,793 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,794 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,795 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:45,797 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:55,998 lora_r4 seed 13 epoch 2: val acc 0.9360 (7.6 steps/s)
+2026-12-27 20:31:56,010 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,012 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,013 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,016 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,017 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,019 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,021 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,023 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,025 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,027 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,029 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:31:56,031 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,235 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,239 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,240 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,241 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,243 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,244 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,245 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,246 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,248 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,249 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,251 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:49,253 Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Gelu`
+2026-12-27 20:39:59,469 lora_r4 seed 13 epoch 3: val acc 0.9362 (7.6 steps/s)
+2026-12-27 20:40:25,156 HTTP Request: HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-12-27 20:40:25,208 HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/revision/main "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 20:40:25,259 HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/revision/main "HTTP/1.1 200 OK"
