@@ -6,6 +6,8 @@ select     pick the ablation levels to confirm, from the screening runs
 aggregate  mean ± 95% CI tables across seeds, paired differences, CSV/JSON
 plot       parameter-efficiency and reliability figures
 analyze    error analysis and head-to-head comparison of two experiments
+report     rebuild published tables and figures from committed results
+predict    classify text with a published run
 diagnose   latency, cost, robustness, stability and representation analyses
 """
 
@@ -244,6 +246,28 @@ def _cmd_diagnose(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_report(args: argparse.Namespace) -> int:
+    from .study_report import build_report
+
+    build_report(Path(args.results), Path(args.out))
+    print(f"wrote {args.out}")
+    return 0
+
+
+def _cmd_predict(args: argparse.Namespace) -> int:
+    from .hub import classify, fetch_run
+
+    model_dir = (
+        Path(args.model_dir)
+        if args.model_dir
+        else fetch_run(args.experiment, args.seed, args.suite)
+    )
+    for text, out in zip(args.text, classify(model_dir, args.text), strict=True):
+        scores = ", ".join(f"{k}={v:.3f}" for k, v in out["probabilities"].items())
+        print(f"{out['label']}\t{text}\n\t{scores}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="lora-study", description=__doc__.split("\n")[0])
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -278,16 +302,29 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("plot", help="figures")
     common(p)
     p.add_argument("--reliability", nargs="*", default=None, help="experiments to plot")
-    p.add_argument("--seed", type=int, default=13)
+    p.add_argument("--seed", type=int, default=15)
     p.set_defaults(func=_cmd_plot)
 
     p = sub.add_parser("analyze", help="error analysis of two experiments")
     common(p)
     p.add_argument("--a", required=True)
     p.add_argument("--b", required=True)
-    p.add_argument("--seed", type=int, default=13)
+    p.add_argument("--seed", type=int, default=15)
     p.add_argument("--examples", type=int, default=8)
     p.set_defaults(func=_cmd_analyze)
+    p = sub.add_parser("report", help="rebuild tables and figures from committed results")
+    p.add_argument("--results", default="results/study_v2")
+    p.add_argument("--out", default="docs")
+    p.set_defaults(func=_cmd_report)
+
+    p = sub.add_parser("predict", help="classify text with a published run")
+    p.add_argument("text", nargs="+")
+    p.add_argument("--experiment", default="lora_r32")
+    p.add_argument("--seed", type=int, default=15)
+    p.add_argument("--suite", choices=("main", "ablation"), default="main")
+    p.add_argument("--model-dir", default=None, help="use a local run folder instead of the Hub")
+    p.set_defaults(func=_cmd_predict)
+
     p = sub.add_parser("diagnose", help="inference-only analyses of saved models")
     common(p)
     p.add_argument("--models-dir", required=True)
